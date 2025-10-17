@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BetHub — Apostas Online (demo)</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- cabeçalho (include) -->
+  <div id="site-header"></div>
+
+  <main class="container">
+    <section class="top-bar">
+      <div class="breadcrumbs">Casa / Esportes / Futebol</div>
+      <div class="search">
+        <input type="search" placeholder="Buscar evento, time ou campeonato" />
+      </div>
+    </section>
+
+    <section class="layout">
+      <aside class="left-col">
+        <div class="card filters">
+          <h3>Filtrar</h3>
+          <label><input type="checkbox" checked> Ao vivo</label>
+          <label><input type="checkbox"> Favoritos</label>
+          <label><input type="checkbox"> Campeonato Nacional</label>
+        </div>
+
+        <div class="card leagues">
+          <h3>Ligas</h3>
+          <ul>
+            <li>Premier League</li>
+            <li>LaLiga</li>
+            <li>Serie A</li>
+            <li>Brasileirão</li>
+          </ul>
+        </div>
+      </aside>
+
+      <section class="center-col">
+        <div class="card event">
+          <div class="event-header">
+            <div>
+              <h2>Flamengo <span>vs</span> Palmeiras</h2>
+              <div class="meta">Campeonato Brasileiro — 20/10/2025 • 20:00</div>
+            </div>
+            <div class="event-actions">
+              <button class="btn ghost" onclick="toggleLive(this)">Ao vivo</button>
+            </div>
+          </div>
+
+          <div class="odds-grid">
+            <div class="market">
+              <h4>Resultado Final</h4>
+              <div class="odds-row">
+                <button class="odd" data-odd="2.10" data-event="1" data-selection="Flamengo">1<br><span>2.10</span></button>
+                <button class="odd" data-odd="3.50" data-event="1" data-selection="Empate">X<br><span>3.50</span></button>
+                <button class="odd" data-odd="3.80" data-event="1" data-selection="Palmeiras">2<br><span>3.80</span></button>
+              </div>
+            </div>
+
+            <div class="market">
+              <h4>Ambas Marcam</h4>
+              <div class="odds-row">
+                <button class="odd" data-odd="1.70" data-event="1" data-selection="Sim">Sim<br><span>1.70</span></button>
+                <button class="odd" data-odd="2.10" data-event="1" data-selection="Não">Não<br><span>2.10</span></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- mais eventos (repetir estrutura) -->
+        <div class="card event small">
+          <div class="event-header">
+            <div><h3>Corinthians vs Santos</h3><div class="meta">Brasileirão — 21/10/2025</div></div>
+            <div class="event-actions"></div>
+          </div>
+          <div class="odds-grid small">
+            <button class="odd" data-odd="2.30" data-event="2" data-selection="Corinthians">1<br><span>2.30</span></button>
+            <button class="odd" data-odd="3.10" data-event="2" data-selection="Empate">X<br><span>3.10</span></button>
+            <button class="odd" data-odd="2.90" data-event="2" data-selection="Santos">2<br><span>2.90</span></button>
+          </div>
+        </div>
+
+      </section>
+
+      <aside class="right-col">
+        <div class="card bet-slip" id="bet-slip">
+          <h3>Bilhete de Aposta</h3>
+          <div class="empty" id="bet-empty">Nenhuma seleção — clique em uma odd para adicionar.</div>
+          <ul id="bets-list"></ul>
+          <div class="bet-summary" id="bet-summary" style="display:none;">
+            <label>Valor da aposta (R$)</label>
+            <input type="number" id="stake" min="1" value="10" />
+            <div class="returns">Retorno potencial: <strong id="potential">0.00</strong></div>
+            <button class="btn" id="place-bet">Fazer Aposta</button>
+          </div>
+        </div>
+
+        <div class="card promo">
+          <h4>Promoções</h4>
+          <p>Ganhe até 100% no primeiro depósito (demo).</p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <!-- rodapé (include) -->
+  <div id="site-footer"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
